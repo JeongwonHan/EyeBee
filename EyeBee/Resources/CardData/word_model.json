@@ -1,0 +1,45 @@
+[
+  { "depth": 0, "flowId": "emergency", "stageTitle": "발화 목적", "term": "긴급 호출", "action": "outputImmediate" },
+  { "depth": 0, "flowId": "fast", "stageTitle": "발화 목적", "term": "바로 대답하기", "action": "navigate" },
+  { "depth": 0, "flowId": "short", "stageTitle": "발화 목적", "term": "한 마디 하기", "action": "navigate" },
+  { "depth": 0, "flowId": "index", "stageTitle": "발화 목적", "term": "책갈피 표현", "action": "navigate" },
+
+  { "depth": 1, "flowId": "fast", "stageTitle": "바로 대답하기", "term": "⭕️\n맞다", "action": "outputImmediate", "variants": ["네", "좋아요", "긍정"] },
+  { "depth": 1, "flowId": "fast", "stageTitle": "바로 대답하기", "term": "❌\n아니다", "action": "outputImmediate", "variants": ["아니요", "싫어요", "부정"] },
+  { "depth": 1, "flowId": "fast", "stageTitle": "바로 대답하기", "term": "❓\n글쎄", "action": "outputImmediate", "output": "글쎄요", "variants": ["글쎄", "나중에요", "잘 모르겠어요"] },
+  { "depth": 1, "flowId": "fast", "stageTitle": "바로 대답하기", "term": "👋\n인사", "action": "outputImmediate", "output": "안녕하세요" },
+
+  { "depth": 1, "flowId": "short", "stageTitle": "한 마디 하기", "term": "요청하기", "action": "navigate" },
+  { "depth": 1, "flowId": "short", "stageTitle": "한 마디 하기", "term": "내 상태 말하기", "action": "navigate" },
+  { "depth": 1, "flowId": "short", "stageTitle": "한 마디 하기", "term": "안부 전하기", "action": "navigate" },
+  { "depth": 1, "flowId": "short", "stageTitle": "한 마디 하기", "term": "이모티콘", "action": "navigate" },
+
+  { "depth": 1, "flowId": "index", "stageTitle": "책갈피 표현", "term": "얼마나 남았어요?", "action": "outputConfirm" },
+  { "depth": 1, "flowId": "index", "stageTitle": "책갈피 표현", "term": "면회 언제예요?", "action": "outputConfirm" },
+  { "depth": 1, "flowId": "index", "stageTitle": "책갈피 표현", "term": "누구세요?", "action": "outputConfirm" },
+  { "depth": 1, "flowId": "index", "stageTitle": "책갈피 표현", "term": "석션 언제예요?", "action": "outputConfirm" },
+
+  { "depth": 2, "flowId": "request", "stageTitle": "요청하기", "term": "석션", "action": "outputConfirm", "output": "석션해주세요" },
+  { "depth": 2, "flowId": "request", "stageTitle": "요청하기", "term": "자세 바꾸기", "action": "outputConfirm", "output": "자세 바꿔주세요" },
+  { "depth": 2, "flowId": "request", "stageTitle": "요청하기", "term": "침대 각도 바꾸기", "action": "outputConfirm", "output": "침대 각도 바꿔주세요" },
+  { "depth": 2, "flowId": "request", "stageTitle": "요청하기", "term": "내 위생 확인", "action": "outputConfirm", "output": "위생 확인해주세요" },
+
+  { "depth": 2, "flowId": "state", "stageTitle": "내 상태 말하기", "term": "아파요", "action": "outputConfirm" },
+  { "depth": 2, "flowId": "state", "stageTitle": "내 상태 말하기", "term": "힘들어요", "action": "outputConfirm" },
+  { "depth": 2, "flowId": "state", "stageTitle": "내 상태 말하기", "term": "더워요", "action": "outputConfirm" },
+  { "depth": 2, "flowId": "state", "stageTitle": "내 상태 말하기", "term": "추워요", "action": "outputConfirm" },
+
+  { "depth": 2, "flowId": "greeting", "stageTitle": "안부 전하기", "term": "미안해요", "action": "outputConfirm" },
+  { "depth": 2, "flowId": "greeting", "stageTitle": "안부 전하기", "term": "고마워요", "action": "outputConfirm" },
+  { "depth": 2, "flowId": "greeting", "stageTitle": "안부 전하기", "term": "건강하세요", "action": "outputConfirm" },
+  { "depth": 2, "flowId": "greeting", "stageTitle": "안부 전하기", "term": "안녕히 가세요", "action": "outputConfirm" },
+
+  { "depth": 2, "flowId": "emoji", "stageTitle": "이모티콘", "term": "👍", "action": "outputConfirm" },
+  { "depth": 2, "flowId": "emoji", "stageTitle": "이모티콘", "term": "👏", "action": "outputConfirm" },
+  { "depth": 2, "flowId": "emoji", "stageTitle": "이모티콘", "term": "😢", "action": "outputConfirm" },
+  { "depth": 2, "flowId": "emoji", "stageTitle": "이모티콘", "term": "😎", "action": "outputConfirm" },
+  { "depth": 2, "flowId": "emoji", "stageTitle": "이모티콘", "term": "🤣", "action": "outputConfirm" },
+  { "depth": 2, "flowId": "emoji", "stageTitle": "이모티콘", "term": "🥺", "action": "outputConfirm" },
+  { "depth": 2, "flowId": "emoji", "stageTitle": "이모티콘", "term": "🥳", "action": "outputConfirm" },
+  { "depth": 2, "flowId": "emoji", "stageTitle": "이모티콘", "term": "🫢", "action": "outputConfirm" }
+]

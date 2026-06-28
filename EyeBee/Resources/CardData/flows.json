@@ -1,0 +1,39 @@
+[
+  {
+    "id": "request",
+    "title": "요청",
+    "emoji": "🙏",
+    "requiresAI": true,
+    "steps": [
+      { "title": "필요한 것 요청하기", "isStatic": true },
+      { "title": "필요한 것 요청하기", "isStatic": false }
+    ]
+  },
+  {
+    "id": "state",
+    "title": "상태",
+    "emoji": "💬",
+    "requiresAI": true,
+    "steps": [
+      { "title": "내 상태 전하기", "isStatic": true }
+    ]
+  },
+  {
+    "id": "question",
+    "title": "질문",
+    "emoji": "❓",
+    "requiresAI": true,
+    "steps": [
+      { "title": "궁금한 점 전하기", "isStatic": true }
+    ]
+  },
+  {
+    "id": "greeting",
+    "title": "인사 ",
+    "emoji": "👋",
+    "requiresAI": false,
+    "steps": [
+      { "title": "인사 전하기", "isStatic": true }
+    ]
+  }
+]

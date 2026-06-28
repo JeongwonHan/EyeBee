@@ -1,0 +1,82 @@
+{
+  "request": {
+    "steps": [
+      {
+        "cards": [
+          { "id": "water",    "label": "물",   "emoji": "💧" },
+          { "id": "food",     "label": "식사", "emoji": "🍚" },
+          { "id": "medicine", "label": "약",   "emoji": "💊" },
+          { "id": "blanket",  "label": "담요", "emoji": "🛏️" },
+          { "id": "position", "label": "자세", "emoji": "🔄" },
+          { "id": "window",   "label": "창문", "emoji": "🪟" }
+        ]
+      },
+      {
+        "cardsByParent": {
+          "water": [
+            { "id": "give_water",  "label": "주세요",  "output": "물 마실게요" },
+            { "id": "no_water",    "label": "괜찮아요", "output": "괜찮아요" }
+          ],
+          "food": [
+            { "id": "give_food",   "label": "주세요",  "output": "식사할게요" },
+            { "id": "no_food",     "label": "괜찮아요", "output": "괜찮아요" }
+          ],
+          "medicine": [
+            { "id": "give_medicine", "label": "주세요",  "output": "약 주세요" },
+            { "id": "no_medicine",   "label": "괜찮아요", "output": "괜찮아요" }
+          ],
+          "blanket": [
+            { "id": "blanket_on",  "label": "덮어주세요", "output": "담요 덮어주세요" },
+            { "id": "blanket_off", "label": "치워주세요", "output": "담요 치워주세요" }
+          ],
+          "position": [
+            { "id": "change_pos",  "label": "바꿔주세요", "output": "자세 바꿔주세요" },
+            { "id": "lift_bed",    "label": "올려주세요", "output": "침대 머리 올려주세요" }
+          ],
+          "window": [
+            { "id": "open_window",  "label": "열어주세요", "output": "창문 열어주세요" },
+            { "id": "close_window", "label": "닫아주세요", "output": "창문 닫아주세요" }
+          ]
+        }
+      }
+    ]
+  },
+  "state": {
+    "steps": [
+      {
+        "cards": [
+          { "id": "pain",       "label": "아파요",   "emoji": "😣" },
+          { "id": "tired",      "label": "피곤해요", "emoji": "😴" },
+          { "id": "hot",        "label": "더워요",   "emoji": "🥵" },
+          { "id": "cold",       "label": "추워요",   "emoji": "🥶" },
+          { "id": "good",       "label": "괜찮아요", "emoji": "😊" },
+          { "id": "discomfort", "label": "불편해요", "emoji": "😟" }
+        ]
+      }
+    ]
+  },
+  "question": {
+    "steps": [
+      {
+        "cards": [
+          { "id": "time",        "label": "지금 몇 시예요?",   "emoji": "🕐" },
+          { "id": "who",         "label": "면회 언제예요?",         "emoji": "👥" },
+          { "id": "test_result", "label": "검사 결과는요?",    "emoji": "📋" },
+          { "id": "treatment",   "label": "석션 언제예요?",   "emoji": "🩺" }
+        ]
+      }
+    ]
+  },
+  "greeting": {
+    "steps": [
+      {
+        "cards": [
+          { "id": "hello",  "label": "안녕하세요",   "emoji": "👋", "output": "안녕하세요" },
+          { "id": "thanks", "label": "감사해요",     "emoji": "🙏", "output": "감사합니다" },
+          { "id": "sorry",  "label": "죄송해요",     "emoji": "😔", "output": "죄송합니다" },
+          { "id": "bye",    "label": "안녕히 가세요", "emoji": "🤗", "output": "안녕히 가세요" }
+        ]
+      }
+    ]
+  }
+}
